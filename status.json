@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-11-28 01:00:34 IST",
+  "timestamp": "2026-11-29 01:00:46 IST",
   "system": {
     "hostname": "pi-nas",
     "os": "Debian 13 (Trixie)",
     "kernel": "6.18.60+rpt-rpi-v8",
     "arch": "aarch64",
-    "uptime": "3 days, 5 hours, 44 minutes",
-    "uptime_seconds": 279890,
-    "load": "0.53 0.39 0.37",
+    "uptime": "4 days, 5 hours, 44 minutes",
+    "uptime_seconds": 366291,
+    "load": "0.22 0.29 0.35",
     "temperature_c": 39.9,
     "throttled": "No",
     "voltage_v": 1.02,
@@ -18,11 +18,11 @@
     },
     "memory": {
       "total": "7.6Gi",
-      "used": "3.1Gi",
-      "percent": 40,
+      "used": "3.3Gi",
+      "percent": 43,
       "swap_total": "2.0Gi",
-      "swap_used": "765Mi",
-      "swap_percent": 37
+      "swap_used": "1.1Gi",
+      "swap_percent": 55
     }
   },
   "storage": {
@@ -30,14 +30,14 @@
       "model": "WDC WDS120G2G0A-00JH30",
       "device": "/dev/sda",
       "total": "111.8G",
-      "used": "52G",
-      "available": "52G",
-      "percent_used": 50,
+      "used": "55G",
+      "available": "49G",
+      "percent_used": 53,
       "mount": "/",
       "smart": {
         "health": "PASSED",
-        "temperature_c": "46",
-        "power_on_hours": "4128",
+        "temperature_c": "43",
+        "power_on_hours": "4152",
         "reallocated_sectors": "1",
         "wearout_indicator": "redacted"
       }
@@ -48,15 +48,15 @@
       "total": "465.8G",
       "used": "83G",
       "available": "352G",
-      "percent_used": 19,
+      "percent_used": 20,
       "mount": "/mnt/nas (label: OLD MAN)",
       "state": "ACTIVE or IDLE",
       "smart": {
         "health": "PASSED",
-        "temperature_c": "32",
-        "power_on_hours": "5045",
+        "temperature_c": "31",
+        "power_on_hours": "5069",
         "reallocated_sectors": "0",
-        "load_cycle_count": "26723"
+        "load_cycle_count": "26805"
       }
     }
   },
@@ -69,7 +69,7 @@
     "running": 17,
     "total": 20,
     "list": [
-      "{\"name\":\"omniroute\",\"status\":\"Up 2 days (healthy)\"},{\"name\":\"n8n\",\"status\":\"Up 3 days (healthy)\"},{\"name\":\"grafana\",\"status\":\"Up 3 days\"},{\"name\":\"prometheus\",\"status\":\"Up 3 days\"},{\"name\":\"cloudflared\",\"status\":\"Up 3 days\"},{\"name\":\"gotify\",\"status\":\"Up 3 days (healthy)\"},{\"name\":\"portainer\",\"status\":\"Up 3 days\"},{\"name\":\"qdrant\",\"status\":\"Up 3 days\"},{\"name\":\"krishna-server-voice-1\",\"status\":\"Exited (0) 6 days ago\"},{\"name\":\"krishna-server-krishna-1\",\"status\":\"Exited (0) 6 days ago\"},{\"name\":\"council-dash\",\"status\":\"Up 3 days\"},{\"name\":\"nas-samba\",\"status\":\"Up 3 days (healthy)\"},{\"name\":\"smartctl_exporter\",\"status\":\"Up 3 days\"},{\"name\":\"uptime-kuma\",\"status\":\"Up 3 days (healthy)\"},{\"name\":\"node_exporter\",\"status\":\"Up 3 days\"},{\"name\":\"sds011_exporter\",\"status\":\"Up 3 days\"},{\"name\":\"bmp280_exporter\",\"status\":\"Up 3 days\"},{\"name\":\"search-mcp\",\"status\":\"Up 3 days\"},{\"name\":\"github-mcp\",\"status\":\"Up 3 days\"},{\"name\":\"mediamtx\",\"status\":\"Exited (0) 10 days ago\"}"
+      "{\"name\":\"omniroute\",\"status\":\"Up 3 days (healthy)\"},{\"name\":\"n8n\",\"status\":\"Up 4 days (healthy)\"},{\"name\":\"grafana\",\"status\":\"Up 4 days\"},{\"name\":\"prometheus\",\"status\":\"Up 4 days\"},{\"name\":\"cloudflared\",\"status\":\"Up 4 days\"},{\"name\":\"gotify\",\"status\":\"Up 4 days (healthy)\"},{\"name\":\"portainer\",\"status\":\"Up 4 days\"},{\"name\":\"qdrant\",\"status\":\"Up 4 days\"},{\"name\":\"krishna-server-voice-1\",\"status\":\"Exited (0) 7 days ago\"},{\"name\":\"krishna-server-krishna-1\",\"status\":\"Exited (0) 7 days ago\"},{\"name\":\"council-dash\",\"status\":\"Up 4 days\"},{\"name\":\"nas-samba\",\"status\":\"Up 4 days (healthy)\"},{\"name\":\"smartctl_exporter\",\"status\":\"Up 4 days\"},{\"name\":\"uptime-kuma\",\"status\":\"Up 4 days (healthy)\"},{\"name\":\"node_exporter\",\"status\":\"Up 4 days\"},{\"name\":\"sds011_exporter\",\"status\":\"Up 4 days\"},{\"name\":\"bmp280_exporter\",\"status\":\"Up 4 days\"},{\"name\":\"search-mcp\",\"status\":\"Up 4 days\"},{\"name\":\"github-mcp\",\"status\":\"Up 4 days\"},{\"name\":\"mediamtx\",\"status\":\"Exited (0) 11 days ago\"}"
     ]
   },
   "maintenance": {
