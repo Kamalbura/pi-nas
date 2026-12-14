@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-14 01:00:34 IST",
+  "timestamp": "2026-12-15 01:00:37 IST",
   "system": {
     "hostname": "pi-nas",
     "os": "Debian 13 (Trixie)",
     "kernel": "6.18.65+rpt-rpi-v8",
     "arch": "aarch64",
-    "uptime": "21 hours, 35 minutes",
-    "uptime_seconds": 77736,
-    "load": "0.35 0.33 0.27",
-    "temperature_c": 39.4,
+    "uptime": "1 day, 21 hours, 35 minutes",
+    "uptime_seconds": 164136,
+    "load": "0.27 0.20 0.19",
+    "temperature_c": 38.9,
     "throttled": "No",
     "voltage_v": 1.02,
     "cpu": {
@@ -18,11 +18,11 @@
     },
     "memory": {
       "total": "7.6Gi",
-      "used": "2.9Gi",
+      "used": "2.8Gi",
       "percent": 37,
       "swap_total": "2.0Gi",
-      "swap_used": "265Mi",
-      "swap_percent": 13
+      "swap_used": "369Mi",
+      "swap_percent": 18
     }
   },
   "storage": {
@@ -36,8 +36,8 @@
       "mount": "/",
       "smart": {
         "health": "PASSED",
-        "temperature_c": "42",
-        "power_on_hours": "4493",
+        "temperature_c": "45",
+        "power_on_hours": "4517",
         "reallocated_sectors": "1",
         "wearout_indicator": "redacted"
       }
@@ -53,10 +53,10 @@
       "state": "ACTIVE or IDLE",
       "smart": {
         "health": "PASSED",
-        "temperature_c": "33",
-        "power_on_hours": "5407",
+        "temperature_c": "31",
+        "power_on_hours": "5431",
         "reallocated_sectors": "0",
-        "load_cycle_count": "28293"
+        "load_cycle_count": "28371"
       }
     }
   },
@@ -69,7 +69,7 @@
     "running": 17,
     "total": 20,
     "list": [
-      "{\"name\":\"nas-samba\",\"status\":\"Up 40 hours (healthy)\"},{\"name\":\"n8n\",\"status\":\"Up 40 hours (healthy)\"},{\"name\":\"omniroute\",\"status\":\"Up 40 hours (healthy)\"},{\"name\":\"grafana\",\"status\":\"Up 40 hours\"},{\"name\":\"prometheus\",\"status\":\"Up 40 hours\"},{\"name\":\"cloudflared\",\"status\":\"Up 40 hours\"},{\"name\":\"gotify\",\"status\":\"Up 40 hours (healthy)\"},{\"name\":\"portainer\",\"status\":\"Up 40 hours\"},{\"name\":\"qdrant\",\"status\":\"Up 40 hours\"},{\"name\":\"krishna-server-voice-1\",\"status\":\"Exited (0) 3 weeks ago\"},{\"name\":\"krishna-server-krishna-1\",\"status\":\"Exited (0) 3 weeks ago\"},{\"name\":\"council-dash\",\"status\":\"Up 40 hours\"},{\"name\":\"smartctl_exporter\",\"status\":\"Up 40 hours\"},{\"name\":\"uptime-kuma\",\"status\":\"Up 40 hours (healthy)\"},{\"name\":\"node_exporter\",\"status\":\"Up 40 hours\"},{\"name\":\"sds011_exporter\",\"status\":\"Up 40 hours\"},{\"name\":\"bmp280_exporter\",\"status\":\"Up 40 hours\"},{\"name\":\"search-mcp\",\"status\":\"Up 40 hours\"},{\"name\":\"github-mcp\",\"status\":\"Up 40 hours\"},{\"name\":\"mediamtx\",\"status\":\"Exited (0) 3 weeks ago\"}"
+      "{\"name\":\"nas-samba\",\"status\":\"Up 2 days (healthy)\"},{\"name\":\"n8n\",\"status\":\"Up 2 days (healthy)\"},{\"name\":\"omniroute\",\"status\":\"Up 2 days (healthy)\"},{\"name\":\"grafana\",\"status\":\"Up 2 days\"},{\"name\":\"prometheus\",\"status\":\"Up 2 days\"},{\"name\":\"cloudflared\",\"status\":\"Up 2 days\"},{\"name\":\"gotify\",\"status\":\"Up 2 days (healthy)\"},{\"name\":\"portainer\",\"status\":\"Up 2 days\"},{\"name\":\"qdrant\",\"status\":\"Up 2 days\"},{\"name\":\"krishna-server-voice-1\",\"status\":\"Exited (0) 3 weeks ago\"},{\"name\":\"krishna-server-krishna-1\",\"status\":\"Exited (0) 3 weeks ago\"},{\"name\":\"council-dash\",\"status\":\"Up 2 days\"},{\"name\":\"smartctl_exporter\",\"status\":\"Up 2 days\"},{\"name\":\"uptime-kuma\",\"status\":\"Up 2 days (healthy)\"},{\"name\":\"node_exporter\",\"status\":\"Up 2 days\"},{\"name\":\"sds011_exporter\",\"status\":\"Up 2 days\"},{\"name\":\"bmp280_exporter\",\"status\":\"Up 2 days\"},{\"name\":\"search-mcp\",\"status\":\"Up 2 days\"},{\"name\":\"github-mcp\",\"status\":\"Up 2 days\"},{\"name\":\"mediamtx\",\"status\":\"Exited (0) 3 weeks ago\"}"
     ]
   },
   "maintenance": {
