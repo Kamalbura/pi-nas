@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-18 01:00:27 IST",
+  "timestamp": "2026-12-19 01:00:57 IST",
   "system": {
     "hostname": "pi-nas",
     "os": "Debian 13 (Trixie)",
     "kernel": "6.18.65+rpt-rpi-v8",
     "arch": "aarch64",
-    "uptime": "4 days, 21 hours, 35 minutes",
-    "uptime_seconds": 423336,
-    "load": "0.35 0.28 0.27",
-    "temperature_c": 39.4,
+    "uptime": "19 minutes",
+    "uptime_seconds": 1156,
+    "load": "0.26 0.33 0.46",
+    "temperature_c": 39.9,
     "throttled": "No",
     "voltage_v": 1.02,
     "cpu": {
@@ -18,11 +18,11 @@
     },
     "memory": {
       "total": "7.6Gi",
-      "used": "2.9Gi",
-      "percent": 37,
+      "used": "2.7Gi",
+      "percent": 35,
       "swap_total": "2.0Gi",
-      "swap_used": "608Mi",
-      "swap_percent": 30
+      "swap_used": "0B",
+      "swap_percent": 0
     }
   },
   "storage": {
@@ -37,7 +37,7 @@
       "smart": {
         "health": "PASSED",
         "temperature_c": "42",
-        "power_on_hours": "4589",
+        "power_on_hours": "4611",
         "reallocated_sectors": "1",
         "wearout_indicator": "redacted"
       }
@@ -53,29 +53,29 @@
       "state": "ACTIVE or IDLE",
       "smart": {
         "health": "PASSED",
-        "temperature_c": "31",
-        "power_on_hours": "5503",
+        "temperature_c": "33",
+        "power_on_hours": "5527",
         "reallocated_sectors": "0",
-        "load_cycle_count": "28609"
+        "load_cycle_count": "28664"
       }
     }
   },
   "network": {
     "lan": "up",
     "tailscale": "connected",
-    "tailscale_proxies": 6
+    "tailscale_proxies": 4
   },
   "containers": {
     "running": 17,
     "total": 20,
     "list": [
-      "{\"name\":\"nas-samba\",\"status\":\"Up 5 days (healthy)\"},{\"name\":\"n8n\",\"status\":\"Up 5 days (healthy)\"},{\"name\":\"omniroute\",\"status\":\"Up 5 days (healthy)\"},{\"name\":\"grafana\",\"status\":\"Up 5 days\"},{\"name\":\"prometheus\",\"status\":\"Up 5 days\"},{\"name\":\"cloudflared\",\"status\":\"Up 5 days\"},{\"name\":\"gotify\",\"status\":\"Up 5 days (healthy)\"},{\"name\":\"portainer\",\"status\":\"Up 5 days\"},{\"name\":\"qdrant\",\"status\":\"Up 5 days\"},{\"name\":\"krishna-server-voice-1\",\"status\":\"Exited (0) 3 weeks ago\"},{\"name\":\"krishna-server-krishna-1\",\"status\":\"Exited (0) 3 weeks ago\"},{\"name\":\"council-dash\",\"status\":\"Up 5 days\"},{\"name\":\"smartctl_exporter\",\"status\":\"Up 5 days\"},{\"name\":\"uptime-kuma\",\"status\":\"Up 5 days (healthy)\"},{\"name\":\"node_exporter\",\"status\":\"Up 5 days\"},{\"name\":\"sds011_exporter\",\"status\":\"Up 5 days\"},{\"name\":\"bmp280_exporter\",\"status\":\"Up 5 days\"},{\"name\":\"search-mcp\",\"status\":\"Up 5 days\"},{\"name\":\"github-mcp\",\"status\":\"Up 5 days\"},{\"name\":\"mediamtx\",\"status\":\"Exited (0) 4 weeks ago\"}"
+      "{\"name\":\"qdrant\",\"status\":\"Up 24 minutes\"},{\"name\":\"nas-samba\",\"status\":\"Up 24 minutes (healthy)\"},{\"name\":\"n8n\",\"status\":\"Up 24 minutes (healthy)\"},{\"name\":\"omniroute\",\"status\":\"Up 24 minutes (healthy)\"},{\"name\":\"grafana\",\"status\":\"Up 24 minutes\"},{\"name\":\"prometheus\",\"status\":\"Up 24 minutes\"},{\"name\":\"cloudflared\",\"status\":\"Up 24 minutes\"},{\"name\":\"gotify\",\"status\":\"Up 24 minutes (healthy)\"},{\"name\":\"portainer\",\"status\":\"Up 24 minutes\"},{\"name\":\"krishna-server-voice-1\",\"status\":\"Exited (0) 3 weeks ago\"},{\"name\":\"krishna-server-krishna-1\",\"status\":\"Exited (0) 3 weeks ago\"},{\"name\":\"council-dash\",\"status\":\"Up 24 minutes\"},{\"name\":\"smartctl_exporter\",\"status\":\"Up 24 minutes\"},{\"name\":\"uptime-kuma\",\"status\":\"Up 24 minutes (healthy)\"},{\"name\":\"node_exporter\",\"status\":\"Up 24 minutes\"},{\"name\":\"sds011_exporter\",\"status\":\"Up 24 minutes\"},{\"name\":\"bmp280_exporter\",\"status\":\"Up 24 minutes\"},{\"name\":\"search-mcp\",\"status\":\"Up 24 minutes\"},{\"name\":\"github-mcp\",\"status\":\"Up 24 minutes\"},{\"name\":\"mediamtx\",\"status\":\"Exited (0) 4 weeks ago\"}"
     ]
   },
   "maintenance": {
-    "last_smart_report": "2026-12-13 03:34:35",
+    "last_smart_report": "2026-12-19 00:35:55",
     "hdd_spindown": "10 min idle (APM 127, standby -S 120)",
     "smart_schedule": "Every Sunday 3am",
-    "compose_stacks": 15
+    "compose_stacks": 16
   }
 }
