@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-22 01:01:06 IST",
+  "timestamp": "2026-12-23 01:01:02 IST",
   "system": {
     "hostname": "pi-nas",
     "os": "Debian 13 (Trixie)",
     "kernel": "6.18.65+rpt-rpi-v8",
     "arch": "aarch64",
-    "uptime": "46 minutes",
-    "uptime_seconds": 2792,
-    "load": "0.50 0.37 0.91",
+    "uptime": "1 day, 46 minutes",
+    "uptime_seconds": 89192,
+    "load": "0.52 0.32 0.37",
     "temperature_c": 39.9,
     "throttled": "No",
     "voltage_v": 1.01,
@@ -18,11 +18,11 @@
     },
     "memory": {
       "total": "7.6Gi",
-      "used": "2.1Gi",
-      "percent": 28,
+      "used": "2.6Gi",
+      "percent": 34,
       "swap_total": "2.0Gi",
-      "swap_used": "977Mi",
-      "swap_percent": 48
+      "swap_used": "602Mi",
+      "swap_percent": 29
     }
   },
   "storage": {
@@ -31,13 +31,13 @@
       "device": "/dev/sda",
       "total": "111.8G",
       "used": "59G",
-      "available": "46G",
+      "available": "45G",
       "percent_used": 57,
       "mount": "/",
       "smart": {
         "health": "PASSED",
         "temperature_c": "43",
-        "power_on_hours": "4628",
+        "power_on_hours": "4652",
         "reallocated_sectors": "1",
         "wearout_indicator": "redacted"
       }
@@ -53,10 +53,10 @@
       "state": "ACTIVE or IDLE",
       "smart": {
         "health": "PASSED",
-        "temperature_c": "33",
-        "power_on_hours": "5565",
+        "temperature_c": "30",
+        "power_on_hours": "5589",
         "reallocated_sectors": "0",
-        "load_cycle_count": "29403"
+        "load_cycle_count": "29472"
       }
     }
   },
@@ -69,7 +69,7 @@
     "running": 17,
     "total": 20,
     "list": [
-      "{\"name\":\"qdrant\",\"status\":\"Up 50 minutes\"},{\"name\":\"nas-samba\",\"status\":\"Up 50 minutes (healthy)\"},{\"name\":\"n8n\",\"status\":\"Up 50 minutes (healthy)\"},{\"name\":\"omniroute\",\"status\":\"Up 50 minutes (healthy)\"},{\"name\":\"grafana\",\"status\":\"Up 50 minutes\"},{\"name\":\"prometheus\",\"status\":\"Up 50 minutes\"},{\"name\":\"cloudflared\",\"status\":\"Up 50 minutes\"},{\"name\":\"gotify\",\"status\":\"Up 50 minutes (healthy)\"},{\"name\":\"portainer\",\"status\":\"Up 50 minutes\"},{\"name\":\"krishna-server-voice-1\",\"status\":\"Exited (0) 4 weeks ago\"},{\"name\":\"krishna-server-krishna-1\",\"status\":\"Exited (0) 4 weeks ago\"},{\"name\":\"council-dash\",\"status\":\"Up 50 minutes\"},{\"name\":\"smartctl_exporter\",\"status\":\"Up 50 minutes\"},{\"name\":\"uptime-kuma\",\"status\":\"Up 50 minutes (healthy)\"},{\"name\":\"node_exporter\",\"status\":\"Up 50 minutes\"},{\"name\":\"sds011_exporter\",\"status\":\"Up 50 minutes\"},{\"name\":\"bmp280_exporter\",\"status\":\"Up 50 minutes\"},{\"name\":\"search-mcp\",\"status\":\"Up 50 minutes\"},{\"name\":\"github-mcp\",\"status\":\"Up 50 minutes\"},{\"name\":\"mediamtx\",\"status\":\"Exited (0) 4 weeks ago\"}"
+      "{\"name\":\"qdrant\",\"status\":\"Up 25 hours\"},{\"name\":\"nas-samba\",\"status\":\"Up 25 hours (healthy)\"},{\"name\":\"n8n\",\"status\":\"Up 25 hours (healthy)\"},{\"name\":\"omniroute\",\"status\":\"Up 15 hours (healthy)\"},{\"name\":\"grafana\",\"status\":\"Up 25 hours\"},{\"name\":\"prometheus\",\"status\":\"Up 25 hours\"},{\"name\":\"cloudflared\",\"status\":\"Up 25 hours\"},{\"name\":\"gotify\",\"status\":\"Up 25 hours (healthy)\"},{\"name\":\"portainer\",\"status\":\"Up 25 hours\"},{\"name\":\"krishna-server-voice-1\",\"status\":\"Exited (0) 4 weeks ago\"},{\"name\":\"krishna-server-krishna-1\",\"status\":\"Exited (0) 4 weeks ago\"},{\"name\":\"council-dash\",\"status\":\"Up 25 hours\"},{\"name\":\"smartctl_exporter\",\"status\":\"Up 25 hours\"},{\"name\":\"uptime-kuma\",\"status\":\"Up 25 hours (healthy)\"},{\"name\":\"node_exporter\",\"status\":\"Up 25 hours\"},{\"name\":\"sds011_exporter\",\"status\":\"Up 25 hours\"},{\"name\":\"bmp280_exporter\",\"status\":\"Up 25 hours\"},{\"name\":\"search-mcp\",\"status\":\"Up 25 hours\"},{\"name\":\"github-mcp\",\"status\":\"Up 25 hours\"},{\"name\":\"mediamtx\",\"status\":\"Exited (0) 5 weeks ago\"}"
     ]
   },
   "maintenance": {
