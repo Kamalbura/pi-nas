@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-26 01:00:57 IST",
+  "timestamp": "2026-12-27 01:00:49 IST",
   "system": {
     "hostname": "pi-nas",
     "os": "Debian 13 (Trixie)",
     "kernel": "6.18.65+rpt-rpi-v8",
     "arch": "aarch64",
-    "uptime": "4 days, 46 minutes",
-    "uptime_seconds": 348382,
-    "load": "0.77 0.62 0.64",
-    "temperature_c": 39.4,
+    "uptime": "5 days, 46 minutes",
+    "uptime_seconds": 434769,
+    "load": "0.44 0.55 0.65",
+    "temperature_c": 38.5,
     "throttled": "No",
     "voltage_v": 1.01,
     "cpu": {
@@ -18,11 +18,11 @@
     },
     "memory": {
       "total": "7.6Gi",
-      "used": "3.8Gi",
-      "percent": 50,
+      "used": "2.4Gi",
+      "percent": 32,
       "swap_total": "2.0Gi",
-      "swap_used": "1.3Gi",
-      "swap_percent": 66
+      "swap_used": "1.2Gi",
+      "swap_percent": 58
     }
   },
   "storage": {
@@ -31,13 +31,13 @@
       "device": "/dev/sda",
       "total": "111.8G",
       "used": "60G",
-      "available": "45G",
+      "available": "44G",
       "percent_used": 58,
       "mount": "/",
       "smart": {
         "health": "PASSED",
         "temperature_c": "42",
-        "power_on_hours": "4724",
+        "power_on_hours": "4748",
         "reallocated_sectors": "1",
         "wearout_indicator": "redacted"
       }
@@ -47,16 +47,16 @@
       "device": "/dev/sdb",
       "total": "465.8G",
       "used": "103G",
-      "available": "333G",
+      "available": "332G",
       "percent_used": 24,
       "mount": "/mnt/nas (label: OLD MAN)",
       "state": "ACTIVE or IDLE",
       "smart": {
         "health": "PASSED",
         "temperature_c": "30",
-        "power_on_hours": "5661",
+        "power_on_hours": "5685",
         "reallocated_sectors": "0",
-        "load_cycle_count": "29706"
+        "load_cycle_count": "29785"
       }
     }
   },
@@ -69,7 +69,7 @@
     "running": 17,
     "total": 20,
     "list": [
-      "{\"name\":\"council-dash\",\"status\":\"Up 29 hours\"},{\"name\":\"uptime-kuma\",\"status\":\"Up 29 hours (healthy)\"},{\"name\":\"gotify\",\"status\":\"Up 29 hours (healthy)\"},{\"name\":\"grafana\",\"status\":\"Up 29 hours\"},{\"name\":\"node_exporter\",\"status\":\"Up 29 hours\"},{\"name\":\"prometheus\",\"status\":\"Up 29 hours\"},{\"name\":\"qdrant\",\"status\":\"Up 4 days\"},{\"name\":\"nas-samba\",\"status\":\"Up 4 days (healthy)\"},{\"name\":\"n8n\",\"status\":\"Up 4 days (healthy)\"},{\"name\":\"omniroute\",\"status\":\"Up 3 days (healthy)\"},{\"name\":\"cloudflared\",\"status\":\"Up 4 days\"},{\"name\":\"portainer\",\"status\":\"Up 4 days\"},{\"name\":\"krishna-server-voice-1\",\"status\":\"Exited (0) 4 weeks ago\"},{\"name\":\"krishna-server-krishna-1\",\"status\":\"Exited (0) 4 weeks ago\"},{\"name\":\"smartctl_exporter\",\"status\":\"Up 4 days\"},{\"name\":\"sds011_exporter\",\"status\":\"Up 4 days\"},{\"name\":\"bmp280_exporter\",\"status\":\"Up 4 days\"},{\"name\":\"search-mcp\",\"status\":\"Up 4 days\"},{\"name\":\"github-mcp\",\"status\":\"Up 4 days\"},{\"name\":\"mediamtx\",\"status\":\"Exited (0) 5 weeks ago\"}"
+      "{\"name\":\"council-dash\",\"status\":\"Up 2 days\"},{\"name\":\"uptime-kuma\",\"status\":\"Up 2 days (healthy)\"},{\"name\":\"gotify\",\"status\":\"Up 2 days (healthy)\"},{\"name\":\"grafana\",\"status\":\"Up 2 days\"},{\"name\":\"node_exporter\",\"status\":\"Up 2 days\"},{\"name\":\"prometheus\",\"status\":\"Up 2 days\"},{\"name\":\"qdrant\",\"status\":\"Up 5 days\"},{\"name\":\"nas-samba\",\"status\":\"Up 5 days (healthy)\"},{\"name\":\"n8n\",\"status\":\"Up 5 days (healthy)\"},{\"name\":\"omniroute\",\"status\":\"Up 4 days (healthy)\"},{\"name\":\"cloudflared\",\"status\":\"Up 5 days\"},{\"name\":\"portainer\",\"status\":\"Up 5 days\"},{\"name\":\"krishna-server-voice-1\",\"status\":\"Exited (0) 5 weeks ago\"},{\"name\":\"krishna-server-krishna-1\",\"status\":\"Exited (0) 5 weeks ago\"},{\"name\":\"smartctl_exporter\",\"status\":\"Up 5 days\"},{\"name\":\"sds011_exporter\",\"status\":\"Up 5 days\"},{\"name\":\"bmp280_exporter\",\"status\":\"Up 5 days\"},{\"name\":\"search-mcp\",\"status\":\"Up 5 days\"},{\"name\":\"github-mcp\",\"status\":\"Up 5 days\"},{\"name\":\"mediamtx\",\"status\":\"Exited (0) 5 weeks ago\"}"
     ]
   },
   "maintenance": {
